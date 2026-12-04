@@ -6,9 +6,11 @@
 
 **在 Android 手机上本地运行 35B MoE 大模型。**
 
+> **v1.0.0 · APK 61.4 MB · 需要 arm64 设备**
+
 一键启停 · 参数调优 · 模型库切换 · OpenAI 兼容 API · 数据不出机
 
-[![Platform](https://img.shields.io/badge/platform-Android%208%2B-3DDC84?logo=android&logoColor=white)](#)
+[![Platform](https://img.shields.io/badge/platform-Android%209%2B-3DDC84?logo=android&logoColor=white)](#)
 [![Version](https://img.shields.io/badge/version-1.0.0-0A84FF)](#)
 [![License](https://img.shields.io/badge/license-MIT-black)](LICENSE)
 
