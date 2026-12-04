@@ -134,7 +134,7 @@ fun ManagerScreen() {
             Spacer(Modifier.height(10.dp))
 
             // ---------- 大标题 ----------
-            Text("Edge0", style = Type.LargeTitle, color = Edge0.Label)
+            Text("huahua 管理器", style = Type.LargeTitle, color = Edge0.Label)
             Text("iQOO 15 · 35B MoE · CPU", style = Type.Subhead, color = Edge0.Label2)
             Spacer(Modifier.height(18.dp))
 
